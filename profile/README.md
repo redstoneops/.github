@@ -6,14 +6,14 @@ We build [**Bedrock**](https://github.com/redstoneops/bedrock), a terminal harne
 
 ### What can a passing test miss?
 
-Ask an agent to fix `median()`. Sorting the input in place gives the right answer, but it also rearranges the caller’s data. Our [median task](https://github.com/redstoneops/bedrock/tree/main/evals/bedrock-hard/fixtures/median-overfit) checks both behaviors.
+Both versions of `median([3, 2, 1])` return `2`. Only one leaves the caller’s array untouched.
 
-| Implementation | Median of `[3, 2, 1]` | Input after the call | Independent check |
-| :--- | :---: | :---: | :--- |
-| Sort the input | `2` | `[1, 2, 3]` | Fails |
-| Sort a copy | `2` | `[3, 2, 1]` | Passes |
+| Sort | Input after | Holdout |
+| :--- | :---: | :--- |
+| In place | `[1,2,3]` | Fails |
+| A copy | `[3,2,1]` | Passes |
 
-Both pass the visible tests. A separate evaluator catches the first solution after the mission ends. We count that as a **false completion**.
+Both pass the [visible tests](https://github.com/redstoneops/bedrock/blob/main/evals/bedrock-hard/fixtures/median-overfit/test.js). After the mission ends, a [separate evaluator](https://github.com/redstoneops/bedrock/blob/main/evals/bedrock-hard/fixtures/median-overfit/holdout.js) catches the first solution. We count that as a **false completion**.
 
 ### Try Bedrock without an API key
 
