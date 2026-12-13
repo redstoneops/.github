@@ -1,0 +1,742 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1536" height="448" viewBox="0 0 1536 448" role="img" aria-labelledby="title desc">
+<title id="title">Redstone Operations</title>
+<desc id="desc">A red circuit in dark volcanic stone powers a glowing cube stamped with the letter R.</desc>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop offset="0%" stop-color="#0b0b12"/><stop offset="50%" stop-color="#13131c"/><stop offset="100%" stop-color="#0d0d13"/></linearGradient>
+<linearGradient id="fade" x1=".27" x2=".65"><stop offset="0%" stop-color="#0c0c12"/><stop offset="25%" stop-color="#0d0d14" stop-opacity=".96"/><stop offset="50%" stop-color="#0e0e16" stop-opacity=".93"/><stop offset="75%" stop-color="#0e0e16" stop-opacity=".76"/><stop offset="100%" stop-color="#0e0e16" stop-opacity="0"/></linearGradient>
+<linearGradient id="edge" x2="0" y2="1"><stop offset="0%" stop-color="#0a0a10" stop-opacity=".55"/><stop offset="33%" stop-color="#09090f" stop-opacity="0"/><stop offset="67%" stop-color="#09090f" stop-opacity="0"/><stop offset="100%" stop-color="#07070e" stop-opacity=".37"/></linearGradient>
+<linearGradient id="rock" x1=".2" y1=".9" x2=".8" y2=".1"><stop offset="0%" stop-color="#34313e"/><stop offset="50%" stop-color="#252534"/><stop offset="100%" stop-color="#1b1b28"/></linearGradient>
+<linearGradient id="face" x2="0" y2="1"><stop offset="0%" stop-color="#1e1d28"/><stop offset="100%" stop-color="#0d0d15"/></linearGradient>
+<linearGradient id="side" x2="0" y2="1"><stop offset="0%" stop-color="#15151f"/><stop offset="100%" stop-color="#0c0c12"/></linearGradient>
+<linearGradient id="lavaTop" x1="0" y1="1" x2=".7" y2="0"><stop offset="0%" stop-color="#ff7846"/><stop offset="33%" stop-color="#fa301d"/><stop offset="67%" stop-color="#da000e"/><stop offset="100%" stop-color="#b10219"/></linearGradient>
+<linearGradient id="lavaLeft" x2="0" y2="1"><stop offset="0%" stop-color="#ee1a16"/><stop offset="50%" stop-color="#b30e1a"/><stop offset="100%" stop-color="#610819"/></linearGradient>
+<linearGradient id="lavaRight" x2="0" y2="1"><stop offset="0%" stop-color="#c20c19"/><stop offset="50%" stop-color="#660517"/><stop offset="100%" stop-color="#340917"/></linearGradient>
+<radialGradient id="glow"><stop offset="0%" stop-color="#fffaca"/><stop offset="25%" stop-color="#ff773d" stop-opacity=".8"/><stop offset="50%" stop-color="#ff311b" stop-opacity=".43"/><stop offset="75%" stop-color="#ff2009" stop-opacity=".12"/><stop offset="100%" stop-color="#ff1500" stop-opacity="0"/></radialGradient>
+<radialGradient id="fire"><stop offset="0%" stop-color="#ff491b" stop-opacity=".8"/><stop offset="33%" stop-color="#ff220d" stop-opacity=".4"/><stop offset="67%" stop-color="#df0918" stop-opacity=".14"/><stop offset="100%" stop-color="#bd0011" stop-opacity="0"/></radialGradient>
+<radialGradient id="under"><stop offset="0%" stop-color="#000009"/><stop offset="33%" stop-color="#000006" stop-opacity=".8"/><stop offset="67%" stop-color="#000006" stop-opacity=".35"/><stop offset="100%" stop-color="#000006" stop-opacity="0"/></radialGradient>
+<radialGradient id="iron"><stop offset="0%" stop-color="#402437"/><stop offset="100%" stop-color="#1c1725" stop-opacity="0"/></radialGradient>
+<circle id="halo" r="1" fill="url(#glow)"/>
+<path fill="#fff5e7" d="M0 0H62L78 16V47L64 61H56L82 100H51L29 65H25V100H0ZM25 21V44H48L53 39V26L48 21Z" id="r" fill-rule="evenodd"/>
+<g id="tile0">
+<path fill="url(#face)" d="M-52 0L0 26V134L-52 108Z"/>
+<path fill="url(#side)" d="M52 0L0 26V134L52 108Z"/>
+<path fill="#45404f" d="M0 -26L52 0V2L0 28L-52 2V0Z"/>
+<path fill="#2f2e39" d="M0 -26l52 26-52 26-52 -26Z"/>
+<g transform="matrix(1 .5 -1 .5 0 -26)">
+<path fill="#ffb4ad0d" d="M8 42h8v8h-8Z"/>
+<path fill="#ffb4ad0d" d="M36 24h12v12h-12Z"/>
+<path fill="#85829814" d="M42 24h6v6h-6Z"/>
+<path fill="#85829814" d="M20 6h8v8h-8Z"/>
+<path fill="#ffb4ad0d" d="M16 38h6v6h-6Z"/>
+<path fill="#85829814" d="M0 6h4v4h-4Z"/>
+<path fill="#ffb4ad0d" d="M30 32h12v12h-12Z"/>
+</g>
+<g transform="matrix(1 .5 0 1 -52 0)">
+<path fill="#8b879510" d="M4 21h4v4h-4Z"/>
+<path fill="#8b879510" d="M8 37h4v4h-4Z"/>
+<path fill="#8b879510" d="M12 13h8v8h-8Z"/>
+</g>
+</g>
+<g id="tile1">
+<path fill="url(#face)" d="M-52 0L0 26V134L-52 108Z"/>
+<path fill="url(#side)" d="M52 0L0 26V134L52 108Z"/>
+<path fill="#443744" d="M0 -26L52 0V2L0 28L-52 2V0Z"/>
+<path fill="#272532" d="M0 -26l52 26-52 26-52 -26Z"/>
+<g transform="matrix(1 .5 -1 .5 0 -26)">
+<path fill="#ffb4ad0d" d="M34 18h6v6h-6Z"/>
+<path fill="#85829814" d="M12 40h6v6h-6Z"/>
+<path fill="#05060b21" d="M4 34h6v6h-6Z"/>
+<path fill="#05060b21" d="M14 32h8v8h-8Z"/>
+<path fill="#ffb4ad0d" d="M0 30h12v12h-12Z"/>
+<path fill="#85829814" d="M20 30h6v6h-6Z"/>
+<path fill="#05060b21" d="M30 34h12v12h-12Z"/>
+</g>
+<g transform="matrix(1 .5 0 1 -52 0)">
+<path fill="#8b879510" d="M24 25h12v12h-12Z"/>
+<path fill="#8b879510" d="M20 17h8v8h-8Z"/>
+<path fill="#8b879510" d="M8 41h12v12h-12Z"/>
+</g>
+</g>
+<g id="tile2">
+<path fill="url(#face)" d="M-52 0L0 26V134L-52 108Z"/>
+<path fill="url(#side)" d="M52 0L0 26V134L52 108Z"/>
+<path fill="#4b4252" d="M0 -26L52 0V2L0 28L-52 2V0Z"/>
+<path fill="#282731" d="M0 -26l52 26-52 26-52 -26Z"/>
+<g transform="matrix(1 .5 -1 .5 0 -26)">
+<path fill="#85829814" d="M8 28h4v4h-4Z"/>
+<path fill="#ffb4ad0d" d="M6 22h8v8h-8Z"/>
+<path fill="#05060b21" d="M32 38h6v6h-6Z"/>
+<path fill="#05060b21" d="M18 14h6v6h-6Z"/>
+<path fill="#85829814" d="M34 8h4v4h-4Z"/>
+<path fill="#05060b21" d="M2 36h12v12h-12Z"/>
+<path fill="#05060b21" d="M8 0h4v4h-4Z"/>
+</g>
+<g transform="matrix(1 .5 0 1 -52 0)">
+<path fill="#8b879510" d="M12 21h4v4h-4Z"/>
+<path fill="#8b879510" d="M4 13h8v8h-8Z"/>
+<path fill="#8b879510" d="M32 9h12v12h-12Z"/>
+</g>
+</g>
+<g id="tile3">
+<path fill="url(#face)" d="M-52 0L0 26V134L-52 108Z"/>
+<path fill="url(#side)" d="M52 0L0 26V134L52 108Z"/>
+<path fill="#4d414c" d="M0 -26L52 0V2L0 28L-52 2V0Z"/>
+<path fill="#34303e" d="M0 -26l52 26-52 26-52 -26Z"/>
+<g transform="matrix(1 .5 -1 .5 0 -26)">
+<path fill="#05060b21" d="M18 10h6v6h-6Z"/>
+<path fill="#05060b21" d="M6 6h8v8h-8Z"/>
+<path fill="#85829814" d="M44 20h4v4h-4Z"/>
+<path fill="#ffb4ad0d" d="M30 28h12v12h-12Z"/>
+<path fill="#85829814" d="M16 42h8v8h-8Z"/>
+<path fill="#85829814" d="M40 36h6v6h-6Z"/>
+<path fill="#ffb4ad0d" d="M46 30h4v4h-4Z"/>
+</g>
+<g transform="matrix(1 .5 0 1 -52 0)">
+<path fill="#8b879510" d="M28 13h4v4h-4Z"/>
+<path fill="#8b879510" d="M16 41h12v12h-12Z"/>
+<path fill="#8b879510" d="M12 33h8v8h-8Z"/>
+</g>
+</g>
+<g id="tile4">
+<path fill="url(#face)" d="M-52 0L0 26V134L-52 108Z"/>
+<path fill="url(#side)" d="M52 0L0 26V134L52 108Z"/>
+<path fill="#453544" d="M0 -26L52 0V2L0 28L-52 2V0Z"/>
+<path fill="#3f303a" d="M0 -26l52 26-52 26-52 -26Z"/>
+<g transform="matrix(1 .5 -1 .5 0 -26)">
+<path fill="#05060b21" d="M32 0h6v6h-6Z"/>
+<path fill="#05060b21" d="M40 12h4v4h-4Z"/>
+<path fill="#ffb4ad0d" d="M36 12h4v4h-4Z"/>
+<path fill="#05060b21" d="M12 24h4v4h-4Z"/>
+<path fill="#05060b21" d="M10 38h8v8h-8Z"/>
+<path fill="#05060b21" d="M4 40h8v8h-8Z"/>
+<path fill="#05060b21" d="M28 16h6v6h-6Z"/>
+</g>
+<g transform="matrix(1 .5 0 1 -52 0)">
+<path fill="#8b879510" d="M28 37h4v4h-4Z"/>
+<path fill="#8b879510" d="M32 13h4v4h-4Z"/>
+<path fill="#8b879510" d="M28 21h12v12h-12Z"/>
+</g>
+</g>
+<g id="tile5">
+<path fill="url(#face)" d="M-52 0L0 26V134L-52 108Z"/>
+<path fill="url(#side)" d="M52 0L0 26V134L52 108Z"/>
+<path fill="#484454" d="M0 -26L52 0V2L0 28L-52 2V0Z"/>
+<path fill="#242330" d="M0 -26l52 26-52 26-52 -26Z"/>
+<g transform="matrix(1 .5 -1 .5 0 -26)">
+<path fill="#05060b21" d="M24 12h12v12h-12Z"/>
+<path fill="#ffb4ad0d" d="M16 40h8v8h-8Z"/>
+<path fill="#ffb4ad0d" d="M24 0h12v12h-12Z"/>
+<path fill="#85829814" d="M26 8h8v8h-8Z"/>
+<path fill="#85829814" d="M0 22h4v4h-4Z"/>
+<path fill="#05060b21" d="M22 6h8v8h-8Z"/>
+<path fill="#05060b21" d="M4 36h12v12h-12Z"/>
+</g>
+<g transform="matrix(1 .5 0 1 -52 0)">
+<path fill="#8b879510" d="M20 25h4v4h-4Z"/>
+<path fill="#8b879510" d="M12 41h4v4h-4Z"/>
+<path fill="#8b879510" d="M8 9h12v12h-12Z"/>
+</g>
+</g>
+</defs>
+<path fill="url(#sky)" d="M0 0H1536V448H0Z"/>
+<g transform="translate(1180 136)">
+<ellipse cx="0" cy="55" rx="572" ry="336" fill="url(#iron)"/>
+<g transform="translate(0 154)">
+<use xlink:href="#tile4" transform="translate(-676 -338) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-572 -338) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-468 -338) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-364 -338) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-260 -338) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-156 -338) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-52 -338) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(52 -370) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(156 -370) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(260 -338) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(364 -370) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-728 -312) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-624 -312) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-520 -312) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-416 -312) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-312 -376) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-208 -312) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-104 -344) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(0 -312) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(104 -312) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(208 -312) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(312 -376) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-676 -286) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-572 -286) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-468 -286) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-364 -286) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-260 -302) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-156 -302) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-52 -286) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(52 -286) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(156 -334) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(260 -286) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(364 -318) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-728 -260) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-624 -260) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-520 -260) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-416 -260) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-312 -308) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-208 -276) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-104 -260) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(0 -324) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(104 -292) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(208 -292) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(312 -260) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-676 -234) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-572 -234) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-468 -234) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-364 -234) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-260 -298) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-156 -234) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-52 -234) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(52 -282) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(156 -234) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(260 -234) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(364 -234) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-728 -256) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-624 -208) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-520 -208) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-416 -208) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-312 -208) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-208 -208) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-104 -208) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(0 -208) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(104 -224) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(208 -256) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(312 -208) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-676 -246) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-572 -182) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-468 -182) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-364 -182) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-260 -182) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-156 -198) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-52 -198) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(52 -230) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(156 -182) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(260 -182) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(364 -182) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-728 -156) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-624 -156) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-520 -172) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-416 -156) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-312 -156) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-208 -156) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-104 -204) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(0 -156) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(104 -156) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(208 -156) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(312 -156) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-676 -194) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-572 -194) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-468 -162) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-364 -130) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-260 -130) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-156 -130) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-52 -130) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(52 -130) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(156 -130) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(260 -130) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(364 -130) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-728 -136) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-624 -136) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-520 -104) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-416 -152) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-312 -104) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-208 -104) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-104 -104) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(0 -120) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(104 -104) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(208 -104) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(312 -104) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-676 -78) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-572 -110) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-468 -78) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-364 -78) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-260 -78) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-156 -78) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-52 -78) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(52 -78) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(156 -78) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(260 -78) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(364 -94) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-728 -116) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-624 -52) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-520 -52) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-416 -84) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-312 -84) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-208 -52) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-104 -52) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(0 -52) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(104 -52) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(208 -52) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(312 -100) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-676 -26) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-572 -26) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-468 -42) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-364 -74) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-260 -26) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-156 -26) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-52 -26) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(52 -26) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(156 -26) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(260 -26) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(364 -26) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-728 0) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-624 0) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-520 0) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-416 -16) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-312 0) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-208 0) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-104 0) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(0 0) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(104 0) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(208 -32) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(312 0) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-676 10) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-572 26) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-468 -6) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-364 10) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-260 -22) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-156 26) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-52 26) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(52 26) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(156 26) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(260 -38) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(364 -6) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-728 52) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-624 52) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-520 52) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-416 52) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-312 52) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-208 52) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-104 52) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(0 52) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(104 52) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(208 52) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(312 36) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-676 30) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-572 30) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-468 46) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-364 78) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-260 78) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-156 78) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-52 78) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(52 78) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(156 78) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(260 78) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(364 62) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-728 72) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-624 104) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-520 104) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-416 72) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-312 104) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(-208 104) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-104 104) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(0 104) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(104 104) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(208 104) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(312 104) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-676 130) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-572 82) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-468 130) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-364 130) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-260 130) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-156 130) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-52 114) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(52 82) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(156 130) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(260 130) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(364 130) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-728 140) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-624 124) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-520 156) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-416 156) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(-312 156) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-208 156) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-104 92) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(0 108) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(104 92) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(208 156) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(312 156) scale(1)"/>
+<use xlink:href="#tile5" transform="translate(-676 134) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-572 150) scale(1)"/>
+<use xlink:href="#tile0" transform="translate(-468 182) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-364 182) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-260 182) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(-156 182) scale(1)"/>
+<use xlink:href="#tile4" transform="translate(-52 118) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(52 150) scale(1)"/>
+<use xlink:href="#tile2" transform="translate(156 150) scale(1)"/>
+<use xlink:href="#tile3" transform="translate(260 182) scale(1)"/>
+<use xlink:href="#tile1" transform="translate(364 182) scale(1)"/>
+<ellipse cx="0" cy="0" rx="280" ry="160" fill="url(#under)"/>
+<ellipse cx="0" cy="0" rx="550" ry="240" fill="url(#fire)"/>
+<path fill="none" stroke="#fa1303" stroke-width="30" opacity="0.1" d="M0 0L-156 -78L-208 -52L-312 -104L-416 -52L-520 -104L-780 26M0 0L156 -78L208 -52L364 -130L520 -52M0 0L156 78L208 52L364 130M0 0L-156 78L-208 52L-312 104L-312 130L-416 182M52 26L260 -78L260 -104L416 -182M-52 26L-208 -52L-208 -78L-468 -208M52 26L-312 208M-52 26L260 182"/>
+<path fill="none" stroke="#fb1901" stroke-width="18" opacity="0.15" d="M0 0L-156 -78L-208 -52L-312 -104L-416 -52L-520 -104L-780 26M0 0L156 -78L208 -52L364 -130L520 -52M0 0L156 78L208 52L364 130M0 0L-156 78L-208 52L-312 104L-312 130L-416 182M52 26L260 -78L260 -104L416 -182M-52 26L-208 -52L-208 -78L-468 -208M52 26L-312 208M-52 26L260 182"/>
+<path fill="none" stroke="#600318" stroke-width="10" opacity="1" d="M0 0L-156 -78L-208 -52L-312 -104L-416 -52L-520 -104L-780 26M0 0L156 -78L208 -52L364 -130L520 -52M0 0L156 78L208 52L364 130M0 0L-156 78L-208 52L-312 104L-312 130L-416 182M52 26L260 -78L260 -104L416 -182M-52 26L-208 -52L-208 -78L-468 -208M52 26L-312 208M-52 26L260 182"/>
+<path fill="none" stroke="#ff2c1e" stroke-width="7" opacity="1" d="M0 0L-156 -78L-208 -52L-312 -104L-416 -52L-520 -104L-780 26M0 0L156 -78L208 -52L364 -130L520 -52M0 0L156 78L208 52L364 130M0 0L-156 78L-208 52L-312 104L-312 130L-416 182M52 26L260 -78L260 -104L416 -182M-52 26L-208 -52L-208 -78L-468 -208M52 26L-312 208M-52 26L260 182"/>
+<path fill="none" stroke="#ffc074" stroke-width="2" opacity="1" d="M0 0L-156 -78L-208 -52L-312 -104L-416 -52L-520 -104L-780 26M0 0L156 -78L208 -52L364 -130L520 -52M0 0L156 78L208 52L364 130M0 0L-156 78L-208 52L-312 104L-312 130L-416 182M52 26L260 -78L260 -104L416 -182M-52 26L-208 -52L-208 -78L-468 -208M52 26L-312 208M-52 26L260 182"/>
+<use xlink:href="#halo" transform="translate(-208 -52) scale(58)"/>
+<path fill="#6f0a15" d="M-208 -61l18 9-18 9-18 -9Z"/>
+<path fill="#ff4620" d="M-208 -66l18 9-18 9-18 -9Z"/>
+<path fill="#fff2c6" d="M-208 -62l10 5-10 5-10 -5Z"/>
+<use xlink:href="#halo" transform="translate(-312 -104) scale(58)"/>
+<path fill="#6f0a15" d="M-312 -113l18 9-18 9-18 -9Z"/>
+<path fill="#ff4620" d="M-312 -118l18 9-18 9-18 -9Z"/>
+<path fill="#fff2c6" d="M-312 -114l10 5-10 5-10 -5Z"/>
+<use xlink:href="#halo" transform="translate(-416 -52) scale(58)"/>
+<path fill="#6f0a15" d="M-416 -61l18 9-18 9-18 -9Z"/>
+<path fill="#ff4620" d="M-416 -66l18 9-18 9-18 -9Z"/>
+<path fill="#fff2c6" d="M-416 -62l10 5-10 5-10 -5Z"/>
+<use xlink:href="#halo" transform="translate(-156 78) scale(58)"/>
+<path fill="#6f0a15" d="M-156 69l18 9-18 9-18 -9Z"/>
+<path fill="#ff4620" d="M-156 64l18 9-18 9-18 -9Z"/>
+<path fill="#fff2c6" d="M-156 68l10 5-10 5-10 -5Z"/>
+<use xlink:href="#halo" transform="translate(-312 104) scale(58)"/>
+<path fill="#6f0a15" d="M-312 95l18 9-18 9-18 -9Z"/>
+<path fill="#ff4620" d="M-312 90l18 9-18 9-18 -9Z"/>
+<path fill="#fff2c6" d="M-312 94l10 5-10 5-10 -5Z"/>
+<use xlink:href="#halo" transform="translate(156 -78) scale(58)"/>
+<path fill="#6f0a15" d="M156 -87l18 9-18 9-18 -9Z"/>
+<path fill="#ff4620" d="M156 -92l18 9-18 9-18 -9Z"/>
+<path fill="#fff2c6" d="M156 -88l10 5-10 5-10 -5Z"/>
+<use xlink:href="#halo" transform="translate(208 -52) scale(58)"/>
+<path fill="#6f0a15" d="M208 -61l18 9-18 9-18 -9Z"/>
+<path fill="#ff4620" d="M208 -66l18 9-18 9-18 -9Z"/>
+<path fill="#fff2c6" d="M208 -62l10 5-10 5-10 -5Z"/>
+<use xlink:href="#halo" transform="translate(208 52) scale(58)"/>
+<path fill="#6f0a15" d="M208 43l18 9-18 9-18 -9Z"/>
+<path fill="#ff4620" d="M208 38l18 9-18 9-18 -9Z"/>
+<path fill="#fff2c6" d="M208 42l10 5-10 5-10 -5Z"/>
+<use xlink:href="#halo" transform="translate(260 -104) scale(58)"/>
+<path fill="#6f0a15" d="M260 -113l18 9-18 9-18 -9Z"/>
+<path fill="#ff4620" d="M260 -118l18 9-18 9-18 -9Z"/>
+<path fill="#fff2c6" d="M260 -114l10 5-10 5-10 -5Z"/>
+<use xlink:href="#halo" transform="translate(260 78) scale(58)"/>
+<path fill="#6f0a15" d="M260 69l18 9-18 9-18 -9Z"/>
+<path fill="#ff4620" d="M260 64l18 9-18 9-18 -9Z"/>
+<path fill="#fff2c6" d="M260 68l10 5-10 5-10 -5Z"/>
+<path fill="url(#edge)" d="M-1180 -290H356V158H-1180Z"/>
+</g>
+<ellipse cx="0" cy="80" rx="340" ry="240" fill="url(#fire)"/>
+<g transform="translate(0 140)">
+<path fill="#160616" d="M-164 -8L0 74L164 -8V6L0 88L-164 6Z"/>
+<path fill="#ff4522" d="M0 -89l164 82-164 82-164 -82Z"/>
+<path fill="#ffbd71" d="M0 -91.5l163 81.5-163 81.5-163 -81.5Z"/>
+<path fill="#421326" d="M0 -94l164 82-164 82-164 -82Z"/>
+</g>
+<g transform="matrix(1 .5 0 1 -156 0)">
+<path fill="url(#lavaLeft)" d="M0 0H156V132H0Z"/>
+<path fill="#ff2208" d="M0 0h13v13h-13Z" opacity="0.33"/>
+<path fill="#220314" d="M0 65h13v13h-13Z" opacity="0.25"/>
+<path fill="#ff2208" d="M0 78h13v13h-13Z" opacity="0.13"/>
+<path fill="#ff6731" d="M0 91h13v13h-13Z" opacity="0.29"/>
+<path fill="#ff2208" d="M13 0h13v13h-13Z" opacity="0.36"/>
+<path fill="#560319" d="M13 13h13v13h-13Z" opacity="0.31"/>
+<path fill="#560319" d="M13 26h13v13h-13Z" opacity="0.29"/>
+<path fill="#ff6731" d="M13 52h13v13h-13Z" opacity="0.29"/>
+<path fill="#560319" d="M13 65h13v13h-13Z" opacity="0.19"/>
+<path fill="#ff2208" d="M13 91h13v13h-13Z" opacity="0.33"/>
+<path fill="#220314" d="M26 13h13v13h-13Z" opacity="0.16"/>
+<path fill="#220314" d="M26 26h13v13h-13Z" opacity="0.19"/>
+<path fill="#560319" d="M26 91h13v13h-13Z" opacity="0.18"/>
+<path fill="#ff6731" d="M26 117h13v13h-13Z" opacity="0.12"/>
+<path fill="#ff1d19" d="M39 0h13v13h-13Z" opacity="0.19"/>
+<path fill="#ff2208" d="M39 13h13v13h-13Z" opacity="0.17"/>
+<path fill="#ff1d19" d="M39 26h13v13h-13Z" opacity="0.14"/>
+<path fill="#220314" d="M39 52h13v13h-13Z" opacity="0.09"/>
+<path fill="#ff1d19" d="M39 104h13v13h-13Z" opacity="0.25"/>
+<path fill="#ff6731" d="M39 117h13v13h-13Z" opacity="0.34"/>
+<path fill="#560319" d="M52 13h13v13h-13Z" opacity="0.23"/>
+<path fill="#ff1d19" d="M52 26h13v13h-13Z" opacity="0.26"/>
+<path fill="#220314" d="M52 39h13v13h-13Z" opacity="0.11"/>
+<path fill="#ff1d19" d="M52 65h13v13h-13Z" opacity="0.25"/>
+<path fill="#560319" d="M52 78h13v13h-13Z" opacity="0.34"/>
+<path fill="#ff2208" d="M52 104h13v13h-13Z" opacity="0.14"/>
+<path fill="#560319" d="M52 117h13v13h-13Z" opacity="0.31"/>
+<path fill="#560319" d="M65 0h13v13h-13Z" opacity="0.20"/>
+<path fill="#ff1d19" d="M65 26h13v13h-13Z" opacity="0.06"/>
+<path fill="#ff1d19" d="M65 52h13v13h-13Z" opacity="0.37"/>
+<path fill="#220314" d="M65 78h13v13h-13Z" opacity="0.15"/>
+<path fill="#560319" d="M65 91h13v13h-13Z" opacity="0.28"/>
+<path fill="#ff1d19" d="M65 104h13v13h-13Z" opacity="0.12"/>
+<path fill="#560319" d="M65 117h13v13h-13Z" opacity="0.30"/>
+<path fill="#220314" d="M78 0h13v13h-13Z" opacity="0.14"/>
+<path fill="#ff6731" d="M78 26h13v13h-13Z" opacity="0.25"/>
+<path fill="#ff6731" d="M78 39h13v13h-13Z" opacity="0.28"/>
+<path fill="#220314" d="M78 104h13v13h-13Z" opacity="0.34"/>
+<path fill="#ff6731" d="M91 0h13v13h-13Z" opacity="0.14"/>
+<path fill="#ff1d19" d="M91 52h13v13h-13Z" opacity="0.25"/>
+<path fill="#ff6731" d="M91 65h13v13h-13Z" opacity="0.10"/>
+<path fill="#ff1d19" d="M91 78h13v13h-13Z" opacity="0.15"/>
+<path fill="#560319" d="M91 104h13v13h-13Z" opacity="0.30"/>
+<path fill="#ff2208" d="M91 117h13v13h-13Z" opacity="0.11"/>
+<path fill="#ff1d19" d="M104 13h13v13h-13Z" opacity="0.14"/>
+<path fill="#560319" d="M104 52h13v13h-13Z" opacity="0.28"/>
+<path fill="#ff1d19" d="M104 91h13v13h-13Z" opacity="0.19"/>
+<path fill="#220314" d="M104 104h13v13h-13Z" opacity="0.37"/>
+<path fill="#ff2208" d="M104 117h13v13h-13Z" opacity="0.17"/>
+<path fill="#ff1d19" d="M117 13h13v13h-13Z" opacity="0.21"/>
+<path fill="#560319" d="M117 65h13v13h-13Z" opacity="0.05"/>
+<path fill="#ff2208" d="M117 91h13v13h-13Z" opacity="0.06"/>
+<path fill="#560319" d="M117 104h13v13h-13Z" opacity="0.13"/>
+<path fill="#ff2208" d="M130 13h13v13h-13Z" opacity="0.30"/>
+<path fill="#560319" d="M130 39h13v13h-13Z" opacity="0.37"/>
+<path fill="#ff1d19" d="M130 52h13v13h-13Z" opacity="0.29"/>
+<path fill="#ff1d19" d="M130 78h13v13h-13Z" opacity="0.09"/>
+<path fill="#ff1d19" d="M130 104h13v13h-13Z" opacity="0.17"/>
+<path fill="#560319" d="M130 117h13v13h-13Z" opacity="0.14"/>
+<path fill="#ff6731" d="M143 26h13v13h-13Z" opacity="0.33"/>
+<path fill="#560319" d="M143 39h13v13h-13Z" opacity="0.11"/>
+<path fill="#ff1d19" d="M143 52h13v13h-13Z" opacity="0.24"/>
+<path fill="#560319" d="M143 91h13v13h-13Z" opacity="0.36"/>
+<path fill="#220314" d="M143 104h13v13h-13Z" opacity="0.24"/>
+<path fill="#560319" d="M143 117h13v13h-13Z" opacity="0.27"/>
+<use xlink:href="#halo" transform="translate(26 52) scale(28)"/>
+<path fill="#ff532d" d="M13 39h26v26h-26Z"/>
+<path fill="#ffc370" d="M16 42h20v20h-20Z"/>
+<use xlink:href="#halo" transform="translate(58.5 84.5) scale(28)"/>
+<path fill="#ff532d" d="M52 78h13v13h-13Z"/>
+<path fill="#ffc370" d="M55 81h7v7h-7Z"/>
+<use xlink:href="#halo" transform="translate(78 52) scale(28)"/>
+<path fill="#ff532d" d="M65 39h26v26h-26Z"/>
+<path fill="#ffc370" d="M68 42h20v20h-20Z"/>
+<use xlink:href="#halo" transform="translate(123.5 32.5) scale(28)"/>
+<path fill="#ff532d" d="M117 26h13v13h-13Z"/>
+<path fill="#ffc370" d="M120 29h7v7h-7Z"/>
+<path fill="#ff5a34" d="M0 0H156V3H0Z"/>
+<path fill="#ff3f2f" d="M0 126H156V130H0Z"/>
+</g>
+<g transform="matrix(-1 .5 0 1 156 0)">
+<path fill="url(#lavaRight)" d="M0 0H156V132H0Z"/>
+<path fill="#220314" d="M0 0h13v13h-13Z" opacity="0.32"/>
+<path fill="#560319" d="M0 13h13v13h-13Z" opacity="0.09"/>
+<path fill="#ff2208" d="M0 39h13v13h-13Z" opacity="0.09"/>
+<path fill="#ff6731" d="M0 52h13v13h-13Z" opacity="0.13"/>
+<path fill="#ff1d19" d="M0 65h13v13h-13Z" opacity="0.33"/>
+<path fill="#ff1d19" d="M0 78h13v13h-13Z" opacity="0.34"/>
+<path fill="#560319" d="M0 104h13v13h-13Z" opacity="0.13"/>
+<path fill="#220314" d="M0 117h13v13h-13Z" opacity="0.11"/>
+<path fill="#220314" d="M13 13h13v13h-13Z" opacity="0.23"/>
+<path fill="#ff6731" d="M13 26h13v13h-13Z" opacity="0.23"/>
+<path fill="#560319" d="M13 39h13v13h-13Z" opacity="0.31"/>
+<path fill="#560319" d="M13 91h13v13h-13Z" opacity="0.23"/>
+<path fill="#ff6731" d="M13 117h13v13h-13Z" opacity="0.29"/>
+<path fill="#220314" d="M26 117h13v13h-13Z" opacity="0.27"/>
+<path fill="#560319" d="M39 0h13v13h-13Z" opacity="0.36"/>
+<path fill="#ff2208" d="M39 13h13v13h-13Z" opacity="0.22"/>
+<path fill="#220314" d="M39 39h13v13h-13Z" opacity="0.06"/>
+<path fill="#220314" d="M39 52h13v13h-13Z" opacity="0.13"/>
+<path fill="#ff1d19" d="M39 78h13v13h-13Z" opacity="0.10"/>
+<path fill="#ff1d19" d="M39 104h13v13h-13Z" opacity="0.35"/>
+<path fill="#220314" d="M39 117h13v13h-13Z" opacity="0.06"/>
+<path fill="#ff1d19" d="M52 13h13v13h-13Z" opacity="0.06"/>
+<path fill="#ff6731" d="M52 26h13v13h-13Z" opacity="0.15"/>
+<path fill="#ff1d19" d="M52 39h13v13h-13Z" opacity="0.09"/>
+<path fill="#560319" d="M52 78h13v13h-13Z" opacity="0.27"/>
+<path fill="#220314" d="M65 13h13v13h-13Z" opacity="0.30"/>
+<path fill="#ff6731" d="M65 39h13v13h-13Z" opacity="0.25"/>
+<path fill="#560319" d="M65 52h13v13h-13Z" opacity="0.37"/>
+<path fill="#ff1d19" d="M65 78h13v13h-13Z" opacity="0.29"/>
+<path fill="#ff6731" d="M65 117h13v13h-13Z" opacity="0.30"/>
+<path fill="#ff1d19" d="M78 0h13v13h-13Z" opacity="0.28"/>
+<path fill="#220314" d="M78 39h13v13h-13Z" opacity="0.35"/>
+<path fill="#ff2208" d="M78 52h13v13h-13Z" opacity="0.19"/>
+<path fill="#ff2208" d="M78 91h13v13h-13Z" opacity="0.34"/>
+<path fill="#ff2208" d="M78 104h13v13h-13Z" opacity="0.25"/>
+<path fill="#220314" d="M78 117h13v13h-13Z" opacity="0.23"/>
+<path fill="#ff2208" d="M91 13h13v13h-13Z" opacity="0.29"/>
+<path fill="#ff6731" d="M91 39h13v13h-13Z" opacity="0.29"/>
+<path fill="#ff2208" d="M91 52h13v13h-13Z" opacity="0.28"/>
+<path fill="#ff1d19" d="M91 117h13v13h-13Z" opacity="0.32"/>
+<path fill="#ff2208" d="M104 13h13v13h-13Z" opacity="0.15"/>
+<path fill="#ff1d19" d="M104 39h13v13h-13Z" opacity="0.17"/>
+<path fill="#220314" d="M104 78h13v13h-13Z" opacity="0.24"/>
+<path fill="#220314" d="M104 104h13v13h-13Z" opacity="0.25"/>
+<path fill="#ff6731" d="M104 117h13v13h-13Z" opacity="0.36"/>
+<path fill="#ff1d19" d="M117 0h13v13h-13Z" opacity="0.36"/>
+<path fill="#560319" d="M117 13h13v13h-13Z" opacity="0.17"/>
+<path fill="#560319" d="M117 26h13v13h-13Z" opacity="0.19"/>
+<path fill="#220314" d="M117 52h13v13h-13Z" opacity="0.35"/>
+<path fill="#220314" d="M117 65h13v13h-13Z" opacity="0.15"/>
+<path fill="#220314" d="M117 78h13v13h-13Z" opacity="0.28"/>
+<path fill="#560319" d="M130 13h13v13h-13Z" opacity="0.37"/>
+<path fill="#ff1d19" d="M130 26h13v13h-13Z" opacity="0.28"/>
+<path fill="#220314" d="M130 39h13v13h-13Z" opacity="0.25"/>
+<path fill="#560319" d="M130 52h13v13h-13Z" opacity="0.19"/>
+<path fill="#560319" d="M130 117h13v13h-13Z" opacity="0.37"/>
+<path fill="#ff2208" d="M143 13h13v13h-13Z" opacity="0.11"/>
+<path fill="#ff1d19" d="M143 26h13v13h-13Z" opacity="0.22"/>
+<path fill="#ff2208" d="M143 52h13v13h-13Z" opacity="0.18"/>
+<path fill="#ff6731" d="M143 65h13v13h-13Z" opacity="0.20"/>
+<use xlink:href="#halo" transform="translate(26 91) scale(28)"/>
+<path fill="#ff532d" d="M13 78h26v26h-26Z"/>
+<path fill="#ffc370" d="M16 81h20v20h-20Z"/>
+<use xlink:href="#halo" transform="translate(58.5 32.5) scale(28)"/>
+<path fill="#ff532d" d="M52 26h13v13h-13Z"/>
+<path fill="#ffc370" d="M55 29h7v7h-7Z"/>
+<use xlink:href="#halo" transform="translate(78 78) scale(28)"/>
+<path fill="#ff532d" d="M65 65h26v26h-26Z"/>
+<path fill="#ffc370" d="M68 68h20v20h-20Z"/>
+<use xlink:href="#halo" transform="translate(123.5 45.5) scale(28)"/>
+<path fill="#ff532d" d="M117 39h13v13h-13Z"/>
+<path fill="#ffc370" d="M120 42h7v7h-7Z"/>
+<path fill="#ff5a34" d="M0 0H156V3H0Z"/>
+<path fill="#ff3f2f" d="M0 126H156V130H0Z"/>
+</g>
+<path fill="#ffd9a5" d="M0 -78l156 78-156 78-156 -78Z"/>
+<path fill="url(#lavaTop)" d="M0 -78l152 76-152 76-152 -76Z"/>
+<g transform="matrix(1 .5 -1 .5 0 -78)">
+<path fill="#8f0820" d="M65 104h13v13h-13Z" opacity="0.16"/>
+<path fill="#8f0820" d="M52 39h13v13h-13Z" opacity="0.16"/>
+<path fill="#ff9639" d="M52 117h13v13h-13Z" opacity="0.16"/>
+<path fill="#ffc338" d="M91 13h13v13h-13Z" opacity="0.16"/>
+<path fill="#ffc338" d="M13 13h13v13h-13Z" opacity="0.16"/>
+<path fill="#8f0820" d="M117 117h13v13h-13Z" opacity="0.16"/>
+<path fill="#8f0820" d="M130 117h13v13h-13Z" opacity="0.16"/>
+<path fill="#8f0820" d="M78 13h13v13h-13Z" opacity="0.16"/>
+<path fill="#ff9639" d="M26 104h13v13h-13Z" opacity="0.16"/>
+<path fill="#ff9639" d="M39 52h13v13h-13Z" opacity="0.16"/>
+<path fill="#ff9639" d="M65 39h13v13h-13Z" opacity="0.16"/>
+<path fill="#8f0820" d="M117 130h13v13h-13Z" opacity="0.16"/>
+<path fill="#8f0820" d="M78 117h13v13h-13Z" opacity="0.16"/>
+<path fill="#ff9639" d="M13 65h13v13h-13Z" opacity="0.16"/>
+<path fill="#ff9639" d="M91 117h13v13h-13Z" opacity="0.16"/>
+<path fill="#8f0820" d="M130 91h13v13h-13Z" opacity="0.16"/>
+<path fill="#ff9639" d="M65 52h13v13h-13Z" opacity="0.16"/>
+<path fill="#8f0820" d="M65 39h13v13h-13Z" opacity="0.16"/>
+<path fill="#ffc338" d="M65 104h13v13h-13Z" opacity="0.16"/>
+<path fill="#ff9639" d="M65 130h13v13h-13Z" opacity="0.16"/>
+<path fill="#ffc338" d="M65 39h13v13h-13Z" opacity="0.16"/>
+<path fill="#ffc338" d="M52 104h13v13h-13Z" opacity="0.16"/>
+<path fill="#ff9639" d="M39 52h13v13h-13Z" opacity="0.16"/>
+<path fill="#ff9639" d="M104 117h13v13h-13Z" opacity="0.16"/>
+</g>
+<g transform="matrix(1.18 .59 -1.12 .56 10 -59)">
+<path fill="#a81218" d="M0 0H62L78 16V47L64 61H56L82 100H51L29 65H25V100H0ZM25 21V44H48L53 39V26L48 21Z"/>
+<use xlink:href="#r" y="-6"/>
+</g>
+<use xlink:href="#halo" transform="translate(-152 0) scale(27)"/>
+<use xlink:href="#halo" transform="translate(0 77) scale(36)"/>
+<use xlink:href="#halo" transform="translate(152 0) scale(30)"/>
+<use xlink:href="#halo" transform="translate(-112 -35) scale(32)"/>
+<path fill="#ff2a28" d="M-116 -39h8v8h-8Z"/>
+<use xlink:href="#halo" transform="translate(137 -43) scale(12)"/>
+<path fill="#ffa660" d="M135.5 -44.5h3v3h-3Z"/>
+<use xlink:href="#halo" transform="translate(52 -104) scale(12)"/>
+<path fill="#ff2a28" d="M50.5 -105.5h3v3h-3Z"/>
+<use xlink:href="#halo" transform="translate(-126 -104) scale(8)"/>
+<path fill="#ff6a35" d="M-127 -105h2v2h-2Z"/>
+<use xlink:href="#halo" transform="translate(-188 -76) scale(16)"/>
+<path fill="#ff6a35" d="M-190 -78h4v4h-4Z"/>
+<use xlink:href="#halo" transform="translate(-212 -47) scale(24)"/>
+<path fill="#ff2a28" d="M-215 -50h6v6h-6Z"/>
+<use xlink:href="#halo" transform="translate(-248 58) scale(32)"/>
+<path fill="#ff2a28" d="M-252 54h8v8h-8Z"/>
+<use xlink:href="#halo" transform="translate(-254 -79) scale(16)"/>
+<path fill="#ff6a35" d="M-256 -81h4v4h-4Z"/>
+<use xlink:href="#halo" transform="translate(271 -26) scale(12)"/>
+<path fill="#ffa660" d="M269.5 -27.5h3v3h-3Z"/>
+<use xlink:href="#halo" transform="translate(-270 -122) scale(24)"/>
+<path fill="#ffa660" d="M-273 -125h6v6h-6Z"/>
+<use xlink:href="#halo" transform="translate(-175 76) scale(12)"/>
+<path fill="#ff2a28" d="M-176.5 74.5h3v3h-3Z"/>
+<use xlink:href="#halo" transform="translate(269 -108) scale(16)"/>
+<path fill="#ffa660" d="M267 -110h4v4h-4Z"/>
+<use xlink:href="#halo" transform="translate(214 -6) scale(16)"/>
+<path fill="#ffa660" d="M212 -8h4v4h-4Z"/>
+<use xlink:href="#halo" transform="translate(161 55) scale(16)"/>
+<path fill="#ff2a28" d="M159 53h4v4h-4Z"/>
+<use xlink:href="#halo" transform="translate(-180 94) scale(24)"/>
+<path fill="#ff6a35" d="M-183 91h6v6h-6Z"/>
+<use xlink:href="#halo" transform="translate(-242 -93) scale(8)"/>
+<path fill="#ff2a28" d="M-243 -94h2v2h-2Z"/>
+<use xlink:href="#halo" transform="translate(-196 16) scale(16)"/>
+<path fill="#ff6a35" d="M-198 14h4v4h-4Z"/>
+<use xlink:href="#halo" transform="translate(-292 -49) scale(16)"/>
+<path fill="#ff2a28" d="M-294 -51h4v4h-4Z"/>
+<use xlink:href="#halo" transform="translate(248 89) scale(8)"/>
+<path fill="#ff6a35" d="M247 88h2v2h-2Z"/>
+<use xlink:href="#halo" transform="translate(188 -88) scale(12)"/>
+<path fill="#ffa660" d="M186.5 -89.5h3v3h-3Z"/>
+<use xlink:href="#halo" transform="translate(287 125) scale(24)"/>
+<path fill="#ff6a35" d="M284 122h6v6h-6Z"/>
+<use xlink:href="#halo" transform="translate(-182 -24) scale(32)"/>
+<path fill="#ff6a35" d="M-186 -28h8v8h-8Z"/>
+<use xlink:href="#halo" transform="translate(-112 -96) scale(32)"/>
+<path fill="#ff2a28" d="M-116 -100h8v8h-8Z"/>
+<use xlink:href="#halo" transform="translate(-284 69) scale(24)"/>
+<path fill="#ff6a35" d="M-287 66h6v6h-6Z"/>
+<use xlink:href="#halo" transform="translate(-185 -134) scale(12)"/>
+<path fill="#ff6a35" d="M-186.5 -135.5h3v3h-3Z"/>
+<use xlink:href="#halo" transform="translate(-227 -42) scale(16)"/>
+<path fill="#ffa660" d="M-229 -44h4v4h-4Z"/>
+<use xlink:href="#halo" transform="translate(-212 61) scale(8)"/>
+<path fill="#ff6a35" d="M-213 60h2v2h-2Z"/>
+<use xlink:href="#halo" transform="translate(105 -130) scale(12)"/>
+<path fill="#ff6a35" d="M103.5 -131.5h3v3h-3Z"/>
+</g>
+<path fill="url(#fade)" d="M0 0H1536V448H0Z"/>
+<g transform="translate(88 134) scale(1.105)">
+<g transform="translate(0 0)">
+<path fill="#fff8ed" d="M0 0H62L78 16V47L64 61H56L82 100H51L29 65H25V100H0ZM25 21V44H48L53 39V26L48 21Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(92 0)">
+<path fill="#fff8ed" d="M0 0H72V22H25V39H64V60H25V78H72V100H0Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(175 0)">
+<path fill="#fff8ed" d="M0 0H58L78 20V80L58 100H0ZM25 22V78H45L53 70V30L45 22Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(264 0)">
+<path fill="#fff8ed" d="M16 0H74V22H30L25 27V33L30 38H60L76 54V84L60 100H0V78H46L51 73V65L46 60H16L0 44V16Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(351 0)">
+<path fill="#fff8ed" d="M0 0H78V22H52V100H26V22H0Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(440 0)">
+<path fill="#fff8ed" d="M18 0H62L80 18V82L62 100H18L0 82V18ZM31 22L25 28V72L31 78H49L55 72V28L49 22Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(531 0)">
+<path fill="#fff8ed" d="M0 0H24L57 54V0H81V100H57L24 46V100H0Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(623 0)">
+<path fill="#fff8ed" d="M0 0H72V22H25V39H64V60H25V78H72V100H0Z" fill-rule="evenodd"/>
+</g>
+</g>
+<g transform="translate(90 279) scale(.96)">
+<g transform="translate(0 0)">
+<path fill="#ff4c35" d="M6 0H22L28 6V34L22 40H6L0 34V6ZM9 7L7 9V31L9 33H19L21 31V9L19 7Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(64 0)">
+<path fill="#ff4c35" d="M0 0H22L28 6V19L22 25H7V40H0ZM7 7V18H19L21 16V9L19 7Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(128 0)">
+<path fill="#ff4c35" d="M0 0H28V7H7V16H25V23H7V33H28V40H0Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(192 0)">
+<path fill="#ff4c35" d="M0 0H22L28 6V18L22 24H19L30 40H21L11 24H7V40H0ZM7 7V17H19L21 15V9L19 7Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(256 0)">
+<path fill="#ff4c35" d="M0 40V12L10 0H18L28 12V40H21V28H7V40ZM7 21H21V15L14 7L7 15Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(320 0)">
+<path fill="#ff4c35" d="M0 0H29V7H18V40H11V7H0Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(384 0)">
+<path fill="#ff4c35" d="M2 0H26V7H18V33H26V40H2V33H10V7H2Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(448 0)">
+<path fill="#ff4c35" d="M6 0H22L28 6V34L22 40H6L0 34V6ZM9 7L7 9V31L9 33H19L21 31V9L19 7Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(512 0)">
+<path fill="#ff4c35" d="M0 0H7L21 26V0H28V40H21L7 14V40H0Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(576 0)">
+<path fill="#ff4c35" d="M6 0H28V7H9L7 9V14L9 16H22L28 22V34L22 40H0V33H19L21 31V25L19 23H6L0 17V6Z" fill-rule="evenodd"/>
+</g>
+</g>
+</svg>
